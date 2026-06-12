@@ -1,0 +1,13 @@
+# Install PyTorch with CUDA BEFORE this file:
+#   CUDA 12.1:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#   CUDA 11.8:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#   Check your version: nvidia-smi (top-right corner shows CUDA Version)
+
+torch>=2.0.0
+torchvision>=0.15.0
+ray[serve]==2.9.3
+einops>=0.7.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+numpy>=1.24.0
+requests>=2.31.0
